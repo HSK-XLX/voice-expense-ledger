@@ -16,8 +16,8 @@ android {
         applicationId = "com.money.ledger"
         minSdk = 29
         targetSdk = flutter.targetSdkVersion
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
     }
 
     buildTypes {
